@@ -6,6 +6,9 @@ Each entry contains the start date, institution, and student data.
 {% endcomment %}
 
 {% capture all_students %}
+  {% if include.extra_name %}
+    {{ include.extra_start }}|{{ include.extra_name }}|{{ include.extra_role }}|{{ include.extra_institution }}|{{ include.extra_end }}~
+  {% endif %}
   {% for location in locations %}
     {% if location.institutions %}
       {% for institution in location.institutions %}
@@ -34,7 +37,7 @@ Each entry contains the start date, institution, and student data.
     {% if fields.size >= 5 %}
       <li>
         <strong>{{ fields[1] | strip }}</strong><br>
-        {{ fields[2] | strip }}, {{ fields[3] | strip }}<br>
+        {{ fields[2] | strip }}{% assign institution_name = fields[3] | strip %}{% unless institution_name == "" %}, {{ institution_name }}{% endunless %}<br>
 
         <small>
           {{ fields[0] | strip | append: "-01" | date: "%b %Y" }}

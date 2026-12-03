@@ -25,7 +25,7 @@ nav_order: 6
 
 #### Program Committee Membership
 
-- **2027:** [AsiaCCS](https://asiaccs2027.cityu.edu.mo/program-committee/index.html), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27/call-for-papers)
+- **2027:** [AsiaCCS](https://asiaccs2027.cityu.edu.mo/program-committee/index.html), [EuroS&P](https://eurosp2027.ieee-security.org/committee-program.html), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27/call-for-papers)
 - **2026:** [AsiaCCS](https://asiaccs2026.cse.iitkgp.ac.in/program-committee/), [EuroDW](https://eurodw.github.io/), [Algotel](https://algotel-cores26.sciencesconf.org/resource/page/id/3), [UrbCom](https://sites.google.com/view/urbcom2026/committees?authuser=0), [ACSAC](https://www.acsac.org/2026/committees/program/), [WiMob](http://www.wimob.org/wimob2026/committees.php), [NetMob](https://netmob.org/www26/), [IEEE iThings](https://ieee-cybermatics2026.org/committees/iThings)
 - **2025:** [AISec](https://aisec25.hotcrp.com/u/1/users/pc), [WiMob](http://www.wimob.org/wimob2025/committees.php), [TMA](https://hotcrp.dacs.utwente.nl/tma2025/users/pc), [PAM](https://udesa.edu.ar/committees), [Algotel & CoRes](https://algotelcores2025.limos.fr/users/pc)
 - **2024:** [ACSAC](https://www.acsac.org/2024/committees/program/), [WiMob](http://wimob.org/wimob2024/committees.php), [ICNS](https://www.iaria.org/conferences2024/ComICNS24.html), [EuroDW](https://2024.eurosys.org/euroDW.html)

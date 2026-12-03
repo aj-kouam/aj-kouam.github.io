@@ -63,7 +63,7 @@ I have taught undergraduate and graduate courses across several institutions, co
 
 <h3 class="advising-subheading">Current Students</h3>
 
-{% include advising_list.liquid active=true %}
+{% include advising_list.liquid active=true extra_name="Pagnol Kouam Mouaffo" extra_role="Master student" extra_institution="Inria Saclay" extra_start="2026-11" extra_end="2027-01" %}
 
 <h3 class="advising-subheading">Former Students</h3>
 

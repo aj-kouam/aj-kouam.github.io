@@ -243,7 +243,17 @@
       role: Assistant Professor
       link: https://www.bits-pilani.ac.in/dubai/dr-sachit-mishra/
       active: true
-  advising: []
+  advising:
+    - name: Avyukt Chamria
+      role: Student
+      start_date: "2026-11"
+      end_date: null
+      active: true
+    - name: Noreeta Bhavesh Trivedi
+      role: Student
+      start_date: "2026-12"
+      end_date: null
+      active: true
 
 - institution: Inria Lyon
   city: Lyon

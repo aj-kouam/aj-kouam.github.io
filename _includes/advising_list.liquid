@@ -28,7 +28,9 @@ Each entry contains the start date, institution, and student data.
   {% endfor %}
 {% endcapture %}
 
-{% assign students = all_students | strip | split: "~" | sort | reverse %}
+{% assign students_raw = all_students | strip | split: "~" %}
+{% capture normalized_students %}{% for entry in students_raw %}{{ entry | strip }}~{% endfor %}{% endcapture %}
+{% assign students = normalized_students | split: "~" | sort | reverse %}
 
 <ul class="advising-list">
   {% for entry in students %}

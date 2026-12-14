@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Glad to participate in the [**Falling Walls Science Summit**](https://falling-walls.com/) in Berlin from November 6–8, at the invitation of the Embassy of France in Germany.
+Glad to participate in the [**Falling Walls Science Summit**](https://falling-walls.com/) in Berlin at the invitation of the Embassy of France in Germany.
